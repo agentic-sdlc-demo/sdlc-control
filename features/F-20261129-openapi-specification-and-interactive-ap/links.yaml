@@ -1,0 +1,29 @@
+writes:
+- at: '2026-11-29T09:15:23Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: create_feature
+  system: jira
+  artifact: features/F-20261129-openapi-specification-and-interactive-ap/feature.md
+  artifact_commit: cb652ebbacd9336f4ee09a701ec07899baa19761
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    project: TAS
+    site: https://shaheenks.atlassian.net
+    stories:
+    - TAS-18
+    - TAS-19
+    - TAS-20
+    - TAS-21
+    - TAS-22
+    - TAS-23
+    reused: []
+    epic: TAS-3
+    feature: TAS-17
+    estimate: S
+    story_points:
+      TAS-18: 3
+      TAS-19: 2
+      TAS-20: 3
+      TAS-21: 2
+      TAS-22: 3
+      TAS-23: 3
