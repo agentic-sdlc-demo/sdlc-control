@@ -34,3 +34,13 @@ writes:
   results:
     branch: feature/F-20261129-openapi-specification-and-interactive-ap
     agentic-sdlc-demo/app-source: created
+- at: '2026-11-29T09:17:34Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: link_design
+  system: jira
+  artifact: features/F-20261129-openapi-specification-and-interactive-ap/design.md
+  artifact_commit: 465538526f96c2b40d1c5b9b89cf6e6f614173a5
+  approved_by: shaheenks
+  results:
+    feature: TAS-17
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/pull/14
