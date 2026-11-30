@@ -77,3 +77,15 @@ writes:
     url: https://github.com/agentic-sdlc-demo/app-source/pull/6
     branch: agentic-sdlc/feature/F-20261130-starred-tasklists-and-list-switcher
     base: main
+- at: '2026-11-30T13:33:17Z'
+  by: system:sdlc-bot
+  action: security_review
+  system: repositories
+  run_id: ci_security_review:cfa8e937f08b1419c7eb3980
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 6
+    commit: 3ba084b6b45fa811872d56e3bd8383351793b4d3
+    review:
+      id: 6113062082
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/6#pullrequestreview-6113062082
