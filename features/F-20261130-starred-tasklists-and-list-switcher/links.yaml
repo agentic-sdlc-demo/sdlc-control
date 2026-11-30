@@ -1,0 +1,49 @@
+writes:
+- at: '2026-11-30T09:49:24Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: create_feature
+  system: jira
+  artifact: features/F-20261130-starred-tasklists-and-list-switcher/feature.md
+  artifact_commit: ac96efe8f175fd3660732a3947e9477cc7665fe0
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    project: TAS
+    site: https://shaheenks.atlassian.net
+    stories:
+    - TAS-25
+    - TAS-26
+    - TAS-27
+    - TAS-28
+    - TAS-29
+    - TAS-30
+    - TAS-31
+    reused:
+    - TAS-10
+    epic: TAS-10
+    feature: TAS-24
+    estimate: M
+    story_points:
+      TAS-25: 2
+      TAS-26: 3
+      TAS-27: 2
+      TAS-28: 3
+      TAS-29: 3
+      TAS-30: 3
+      TAS-31: 3
+- at: '2026-11-30T09:49:28Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: targets
+  system: repositories
+  results:
+    repositories:
+    - agentic-sdlc-demo/app-source
+- at: '2026-11-30T10:25:30Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: link_design
+  system: jira
+  artifact: features/F-20261130-starred-tasklists-and-list-switcher/design.md
+  artifact_commit: bc47341c28307c1df55acbc34dcbb504da32c997
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    feature: TAS-24
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/blob/agentic-sdlc/feature/F-20261130-starred-tasklists-and-list-switcher/features/F-20261130-starred-tasklists-and-list-switcher/design.md
