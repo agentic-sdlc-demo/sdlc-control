@@ -30,3 +30,10 @@ writes:
       TAS-29: 3
       TAS-30: 3
       TAS-31: 3
+- at: '2026-11-30T09:49:28Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: targets
+  system: repositories
+  results:
+    repositories:
+    - agentic-sdlc-demo/app-source
