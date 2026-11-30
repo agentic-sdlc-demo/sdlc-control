@@ -37,3 +37,13 @@ writes:
   results:
     repositories:
     - agentic-sdlc-demo/app-source
+- at: '2026-11-30T10:25:30Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: link_design
+  system: jira
+  artifact: features/F-20261130-starred-tasklists-and-list-switcher/design.md
+  artifact_commit: bc47341c28307c1df55acbc34dcbb504da32c997
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    feature: TAS-24
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/blob/agentic-sdlc/feature/F-20261130-starred-tasklists-and-list-switcher/features/F-20261130-starred-tasklists-and-list-switcher/design.md
