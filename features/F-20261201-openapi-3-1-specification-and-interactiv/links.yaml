@@ -233,3 +233,16 @@ writes:
     branch: agentic-sdlc/feature/F-20261201-openapi-3-1-specification-and-interactiv
     commit: 51a4ee395efcb3e7070cab04230ed1bded5e1c81
     ok: true
+- at: '2026-12-01T19:34:25Z'
+  by: system:sdlc-bot
+  action: security_review
+  system: repositories
+  run_id: ci_security_review:962a23305b50117770afdf79
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 7
+    commit: 51a4ee395efcb3e7070cab04230ed1bded5e1c81
+    review:
+      id: 6138571271
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/7#pullrequestreview-6138571271
+    findings: []
