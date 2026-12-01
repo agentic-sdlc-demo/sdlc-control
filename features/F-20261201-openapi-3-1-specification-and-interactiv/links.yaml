@@ -246,3 +246,24 @@ writes:
       id: 6138571271
       url: https://github.com/agentic-sdlc-demo/app-source/pull/7#pullrequestreview-6138571271
     findings: []
+- at: '2026-12-01T19:35:03Z'
+  by: system:sdlc-bot
+  action: quality_review
+  system: repositories
+  run_id: ci_quality_review:7b9bb21321d2f7024f17e19d
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 7
+    commit: 51a4ee395efcb3e7070cab04230ed1bded5e1c81
+    review:
+      id: 6138582132
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/7#pullrequestreview-6138582132
+    findings:
+    - severity: major
+      location: Pull Request
+      problem: The pull request title and description do not contain any Jira keys
+        (e.g., TAS-33), which violates traceability rules.
+      evidence: 'Title: ''[agentic-sdlc] OpenAPI 3.1 Specification and Interactive
+        Documentation'''
+      fix: Prefix the pull request title with the corresponding Jira story or feature
+        key, such as '[TAS-33] [agentic-sdlc] OpenAPI...'.
