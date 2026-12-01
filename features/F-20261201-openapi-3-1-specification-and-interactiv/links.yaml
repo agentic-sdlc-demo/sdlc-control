@@ -84,3 +84,35 @@ writes:
       id: 6132327705
       url: https://github.com/agentic-sdlc-demo/app-source/pull/7#pullrequestreview-6132327705
     findings: []
+- at: '2026-12-01T13:37:35Z'
+  by: system:sdlc-bot
+  action: quality_review
+  system: repositories
+  run_id: ci_quality_review:4fbe47238264d376b351fef4
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 7
+    commit: 9a311f89a009c73fb44b2431287f8945c214f687
+    review:
+      id: 6132334614
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/7#pullrequestreview-6132334614
+    findings:
+    - severity: major
+      location: Title
+      problem: The pull request title or description does not contain a Jira story/feature
+        key (e.g., TAS-33), violating the traceability policy.
+      evidence: 'Title: ''[agentic-sdlc] OpenAPI 3.1 Specification and Interactive
+        Documentation'''
+      fix: Prepend the correct Jira key to the PR title, such as '[TAS-33] [agentic-sdlc]
+        OpenAPI 3.1 Specification...'
+    - severity: minor
+      location: docs/openapi.yaml:501
+      problem: The ErrorResponse schema does not document or enumerate the specific
+        machine-readable error codes (validation_error, not_found, already_done, already_open,
+        rate_limited, internal_error), leaving a small gap under the story's acceptance
+        criteria.
+      evidence: The 'code' property under 'components.schemas.ErrorResponse' is a
+        plain string with no list of values or enum defining the actual codes.
+      fix: Add an enum list or describe the specific error codes ('validation_error',
+        'not_found', 'already_done', 'already_open', 'rate_limited', 'internal_error')
+        directly within the description of the 'code' property.
