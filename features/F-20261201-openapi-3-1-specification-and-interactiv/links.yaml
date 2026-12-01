@@ -116,3 +116,14 @@ writes:
       fix: Add an enum list or describe the specific error codes ('validation_error',
         'not_found', 'already_done', 'already_open', 'rate_limited', 'internal_error')
         directly within the description of the 'code' property.
+- at: '2026-12-01T13:37:45Z'
+  by: system:sdlc-bot
+  action: quality_findings
+  system: jira
+  run_id: ci_quality_review:4fbe47238264d376b351fef4
+  results:
+    repo: agentic-sdlc-demo/app-source
+    pull_request: 7
+    key: TAS-38
+    how: created
+    record: records/2026/12/ci_quality_review-4fbe47238264d376b351fef4.md
