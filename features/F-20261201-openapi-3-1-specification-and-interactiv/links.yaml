@@ -31,3 +31,13 @@ writes:
   results:
     repositories:
     - agentic-sdlc-demo/app-source
+- at: '2026-12-01T11:51:34Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: link_design
+  system: jira
+  artifact: features/F-20261201-openapi-3-1-specification-and-interactiv/design.md
+  artifact_commit: 8f8e0d420c048efee458a9962e1c013b0a8c4e59
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    feature: TAS-33
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/blob/agentic-sdlc/feature/F-20261201-openapi-3-1-specification-and-interactiv/features/F-20261201-openapi-3-1-specification-and-interactiv/design.md
