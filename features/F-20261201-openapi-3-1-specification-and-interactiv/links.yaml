@@ -267,3 +267,14 @@ writes:
         Documentation'''
       fix: Prefix the pull request title with the corresponding Jira story or feature
         key, such as '[TAS-33] [agentic-sdlc] OpenAPI...'.
+- at: '2026-12-01T19:35:09Z'
+  by: system:sdlc-bot
+  action: quality_findings
+  system: jira
+  run_id: ci_quality_review:7b9bb21321d2f7024f17e19d
+  results:
+    repo: agentic-sdlc-demo/app-source
+    pull_request: 7
+    key: TAS-38
+    how: updated
+    record: records/2026/12/ci_quality_review-7b9bb21321d2f7024f17e19d.md
