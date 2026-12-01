@@ -137,3 +137,38 @@ writes:
     branch: agentic-sdlc/feature/F-20261201-openapi-3-1-specification-and-interactiv
     commit: fb89940d9028c6a31019753a3f02bf82d452d650
     ok: true
+- at: '2026-12-01T19:14:38Z'
+  by: system:sdlc-bot
+  action: security_review
+  system: repositories
+  run_id: ci_security_review:89b8f4d1b60ccf8397626b7a
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 7
+    commit: fb89940d9028c6a31019753a3f02bf82d452d650
+    review:
+      id: 6138234605
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/7#pullrequestreview-6138234605
+    findings:
+    - severity: minor
+      location: server/src/routes/docs.ts:10
+      problem: Content Security Policy (CSP) uses 'unsafe-inline' for scripts to allow
+        the Swagger UI inline initialization script. This weakens protection against
+        DOM-based XSS if Swagger UI static assets or dependencies have an injection
+        vulnerability.
+      evidence: res.setHeader("Content-Security-Policy", "default-src 'self'; script-src
+        'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;");
+      fix: Remove 'unsafe-inline' from script-src by generating a cryptographic nonce
+        on each request, attaching it to the <script> tag in the HTML template, and
+        specifying 'nonce-<value>' in the CSP header.
+    - severity: minor
+      location: .github/workflows/ci.yml:28
+      problem: Regenerating the package-lock dynamically in CI via `npm install --package-lock-only`
+        and falling back to `npm install` on failure of `npm ci` bypasses lockfile
+        integrity guarantees. This exposes the build process to potential dependency
+        confusion or unvetted transitive package updates at build-time.
+      evidence: 'npm install --package-lock-only || true
+
+        npm ci || npm install'
+      fix: Generate and commit an updated package-lock.json on the feature branch.
+        Configure the CI workflow to strictly use `npm ci` without dynamic workarounds.
