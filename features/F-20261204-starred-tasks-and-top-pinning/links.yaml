@@ -1,0 +1,27 @@
+writes:
+- at: '2026-12-04T18:45:40Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: create_feature
+  system: jira
+  artifact: features/F-20261204-starred-tasks-and-top-pinning/feature.md
+  artifact_commit: 64107bd59815999f9ca3789ea518c8d6061459c5
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    project: TAS
+    site: https://shaheenks.atlassian.net
+    stories:
+    - TAS-40
+    - TAS-41
+    - TAS-42
+    - TAS-43
+    - TAS-44
+    reused: []
+    epic: TAS-32
+    feature: TAS-39
+    estimate: M
+    story_points:
+      TAS-40: 2
+      TAS-41: 3
+      TAS-42: 3
+      TAS-43: 3
+      TAS-44: 2
