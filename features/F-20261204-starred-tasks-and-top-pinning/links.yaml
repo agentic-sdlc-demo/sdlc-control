@@ -42,3 +42,12 @@ writes:
   results:
     feature: TAS-39
     url: https://github.com/agentic-sdlc-demo/sdlc-control/blob/agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning/features/F-20261204-starred-tasks-and-top-pinning/design.md
+- at: '2026-12-04T19:00:21Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: feature_pull_request
+  system: control
+  results:
+    pull_request: 18
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/pull/18
+    branch: agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning
+    base: main
