@@ -32,3 +32,13 @@ writes:
   results:
     repositories:
     - agentic-sdlc-demo/app-source
+- at: '2026-12-04T18:54:23Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: link_design
+  system: jira
+  artifact: features/F-20261204-starred-tasks-and-top-pinning/design.md
+  artifact_commit: 24138422366f1d54a823f4ad982fc623d215d907
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    feature: TAS-39
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/blob/agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning/features/F-20261204-starred-tasks-and-top-pinning/design.md
