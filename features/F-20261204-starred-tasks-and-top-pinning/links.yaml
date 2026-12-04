@@ -92,3 +92,16 @@ writes:
     url: https://github.com/agentic-sdlc-demo/app-source/pull/8
     branch: agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning
     base: main
+- at: '2026-12-04T19:15:05Z'
+  by: system:sdlc-bot
+  action: security_review
+  system: repositories
+  run_id: ci_security_review:a5e11cd9ee04877ac23b00c9
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 8
+    commit: ede9e464f320dfe786a90dd86c2fe28e3b798a19
+    review:
+      id: 6195223818
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/8#pullrequestreview-6195223818
+    findings: []
