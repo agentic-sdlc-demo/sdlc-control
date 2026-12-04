@@ -155,3 +155,16 @@ writes:
     branch: agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning
     commit: 3d9507535995493c936feb8f2bbc6b16ee8b24a7
     ok: true
+- at: '2026-12-04T19:21:32Z'
+  by: system:sdlc-bot
+  action: security_review
+  system: repositories
+  run_id: ci_security_review:820dc1091b816fb4682d075d
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 8
+    commit: 3d9507535995493c936feb8f2bbc6b16ee8b24a7
+    review:
+      id: 6195312898
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/8#pullrequestreview-6195312898
+    findings: []
