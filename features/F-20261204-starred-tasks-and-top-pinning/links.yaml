@@ -1,0 +1,53 @@
+writes:
+- at: '2026-12-04T18:45:40Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: create_feature
+  system: jira
+  artifact: features/F-20261204-starred-tasks-and-top-pinning/feature.md
+  artifact_commit: 64107bd59815999f9ca3789ea518c8d6061459c5
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    project: TAS
+    site: https://shaheenks.atlassian.net
+    stories:
+    - TAS-40
+    - TAS-41
+    - TAS-42
+    - TAS-43
+    - TAS-44
+    reused: []
+    epic: TAS-32
+    feature: TAS-39
+    estimate: M
+    story_points:
+      TAS-40: 2
+      TAS-41: 3
+      TAS-42: 3
+      TAS-43: 3
+      TAS-44: 2
+- at: '2026-12-04T18:45:44Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: targets
+  system: repositories
+  results:
+    repositories:
+    - agentic-sdlc-demo/app-source
+- at: '2026-12-04T18:54:23Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: link_design
+  system: jira
+  artifact: features/F-20261204-starred-tasks-and-top-pinning/design.md
+  artifact_commit: 24138422366f1d54a823f4ad982fc623d215d907
+  approved_by: shaheenks@shaheenks.altostrat.com
+  results:
+    feature: TAS-39
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/blob/agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning/features/F-20261204-starred-tasks-and-top-pinning/design.md
+- at: '2026-12-04T19:00:21Z'
+  by: shaheenks@shaheenks.altostrat.com
+  action: feature_pull_request
+  system: control
+  results:
+    pull_request: 18
+    url: https://github.com/agentic-sdlc-demo/sdlc-control/pull/18
+    branch: agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning
+    base: main
