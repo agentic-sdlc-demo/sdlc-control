@@ -134,3 +134,14 @@ writes:
       evidence: 'PR Title: ''[agentic-sdlc] Starred Tasks and Top Pinning'''
       fix: Prepend the Jira issue key to the PR title (e.g., '[TAS-39] [agentic-sdlc]
         Starred Tasks and Top Pinning').
+- at: '2026-12-04T19:16:12Z'
+  by: system:sdlc-bot
+  action: quality_findings
+  system: jira
+  run_id: ci_quality_review:37d8fbb9f3e949f3c7ffd622
+  results:
+    repo: agentic-sdlc-demo/app-source
+    pull_request: 8
+    key: TAS-45
+    how: created
+    record: records/2026/12/ci_quality_review-37d8fbb9f3e949f3c7ffd622.md
