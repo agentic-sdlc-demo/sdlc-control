@@ -240,3 +240,27 @@ writes:
     branch: agentic-sdlc/feature/F-20261204-starred-tasks-and-top-pinning
     commit: 32a48d6023a8d282bc27d318b6e83b49047a939f
     ok: true
+- at: '2026-12-05T18:53:46Z'
+  by: system:sdlc-bot
+  action: security_review
+  system: repositories
+  run_id: ci_security_review:e4c5be683320fb4edf661efb
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 11
+    commit: 32a48d6023a8d282bc27d318b6e83b49047a939f
+    review:
+      id: 6205318434
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/11#pullrequestreview-6205318434
+    findings:
+    - severity: minor
+      location: server/src/app.ts:13
+      problem: Enabling global gzip/deflate response compression via 'compression()'
+        can expose dynamic responses (especially those containing sensitive data,
+        session IDs, or CSRF tokens combined with user-reflected inputs) to BREACH
+        (Browser Reconnaissance and Exfiltration via Adaptive Compression of Hypertext)
+        attacks.
+      evidence: app.use(compression());
+      fix: Exempt endpoints that return sensitive data or secrets from compression,
+        or ensure that secrets (like CSRF tokens) are properly masked before being
+        compressed and returned.
