@@ -296,3 +296,14 @@ writes:
       evidence: const mod = await import('../src/app');
       fix: Configure Vitest to run tests with full isolation or use a test helper
         to reset the database/module cache between test runs.
+- at: '2026-12-05T18:54:15Z'
+  by: system:sdlc-bot
+  action: quality_findings
+  system: jira
+  run_id: ci_quality_review:3a78724ad04cded77bd9548a
+  results:
+    repo: agentic-sdlc-demo/app-source
+    pull_request: 11
+    key: TAS-46
+    how: created
+    record: records/2026/12/ci_quality_review-3a78724ad04cded77bd9548a.md
