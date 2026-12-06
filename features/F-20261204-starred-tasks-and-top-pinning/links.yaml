@@ -330,3 +330,14 @@ writes:
         (e.g., process.env.ADMIN_USER and process.env.ADMIN_PASSWORD) or a secure
         secrets manager. Additionally, use crypto.timingSafeEqual for safe comparison
         to mitigate timing attacks.
+- at: '2026-12-06T07:12:38Z'
+  by: system:unknown
+  action: security_findings
+  system: jira
+  run_id: ci_security_review:5af5e4f0db805cf7f3e8832f
+  results:
+    repo: agentic-sdlc-demo/app-source
+    pull_request: 12
+    key: TAS-47
+    how: created
+    record: records/2026/12/ci_security_review-5af5e4f0db805cf7f3e8832f.md
