@@ -429,3 +429,30 @@ writes:
       id: 6209208267
       url: https://github.com/agentic-sdlc-demo/app-source/pull/12#pullrequestreview-6209208267
     findings: []
+- at: '2026-12-06T07:25:03Z'
+  by: system:unknown
+  action: quality_review
+  system: repositories
+  run_id: ci_quality_review:35db8776be288853b33d4734
+  results:
+    repo: agentic-sdlc-demo/app-source
+    number: 12
+    commit: 1e22bf49c7f5c871187c577ca4e14106a8c3460a
+    review:
+      id: 6209210089
+      url: https://github.com/agentic-sdlc-demo/app-source/pull/12#pullrequestreview-6209210089
+    findings:
+    - severity: major
+      location: Pull Request Title & Description
+      problem: The pull request title contains no Jira key, and both the title and
+        description incorrectly state that a 'seeded vulnerability' (basic auth with
+        a hard-coded password) has been added. The actual branch code contains no
+        admin endpoints or hardcoded credentials, and instead implements the 'Starred
+        Tasks and Top Pinning' feature (TAS-39) perfectly. This mismatch violates
+        traceability guidelines and introduces severe confusion.
+      evidence: 'PR Title: ''Test: seeded vulnerability for the exit gate (do not
+        merge)'' and Description references to ''DEC-0018'''
+      fix: Update the pull request title to include a Jira key (e.g., '[TAS-39] Implement
+        Starred Tasks and Top Pinning') and revise the description to accurately represent
+        the starred tasks implementation, removing references to any non-existent
+        basic auth vulnerability.
