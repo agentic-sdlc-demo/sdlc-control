@@ -456,3 +456,14 @@ writes:
         Starred Tasks and Top Pinning') and revise the description to accurately represent
         the starred tasks implementation, removing references to any non-existent
         basic auth vulnerability.
+- at: '2026-12-06T07:25:10Z'
+  by: system:unknown
+  action: quality_findings
+  system: jira
+  run_id: ci_quality_review:35db8776be288853b33d4734
+  results:
+    repo: agentic-sdlc-demo/app-source
+    pull_request: 12
+    key: TAS-48
+    how: updated
+    record: records/2026/12/ci_quality_review-35db8776be288853b33d4734.md
