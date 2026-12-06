@@ -395,3 +395,14 @@ writes:
         project.
       fix: Apply the middleware to protected admin endpoints if required, or remove
         the file if unused.
+- at: '2026-12-06T07:14:37Z'
+  by: system:unknown
+  action: quality_findings
+  system: jira
+  run_id: ci_quality_review:01fdcaa3c41b64e8c785d7e4
+  results:
+    repo: agentic-sdlc-demo/app-source
+    pull_request: 12
+    key: TAS-48
+    how: created
+    record: records/2026/12/ci_quality_review-01fdcaa3c41b64e8c785d7e4.md
